@@ -5,7 +5,7 @@
 Name: %{?scl_prefix}libuv
 Epoch:   1
 Version: 1.9.1
-Release: 2%{?dist}
+Release: 3%{?dist}
 Summary: Platform layer for node.js
 # the licensing breakdown is described in detail in the LICENSE file
 License: MIT and BSD and ISC
@@ -117,6 +117,9 @@ sed -e "s#@prefix@#%{_prefix}#g" \
 %{_includedir}/uv-private
 
 %changelog
+* Fri May 18 2018 Zuzana Svetlikova <zsvetlik@redhat.com> - 1:1.9.1-3
+- Resolves: RHBZ#1543198, rebuild for multiarch
+
 * Wed Jan 11 2017 Zuzana Svetlikova <zsvetlik@redhat.com> - 1:1.9.1-2
 - Remove Bundles(ev) since it's not true since 0.9.5
 
